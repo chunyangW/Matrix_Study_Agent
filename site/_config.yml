@@ -1,0 +1,14 @@
+# 网站基本信息
+title: Matrix Study Agent
+description: 基于 Qwen3.5-9B 的本地智能助手
+lang: zh-CN
+
+# 网站地址
+url: "https://chunyangw.github.io"
+baseurl: "/Matrix_Study_Agent"
+
+# 网页主题
+theme: jekyll-theme-cayman
+
+# 隐藏下载按钮
+show_downloads: false
