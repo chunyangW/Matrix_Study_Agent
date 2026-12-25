@@ -8,11 +8,15 @@ layout: default
 
 本项目基于 Qwen3.5-9B、FastAPI 和 PyTorch 构建。
 
+
+
 ## 🚀 快速访问
 
-- [💬 打开 Qwen 聊天界面](http://localhost:8000/)
-- [📖 打开 API 文档](http://localhost:8000/docs)
-- [📦 查看已加载的模型](http://localhost:8000/v1/models)
+
+使用部署在实验室 GPU 服务器上的 Qwen3.5-9B
+进行智能对话。
+
+[进入 AI Chat](./chat/)
 
 ## 🛠️ 技术架构
 
